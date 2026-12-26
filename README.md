@@ -95,4 +95,3 @@ sh ./build.sh                        # 打包刷机 zip（ko/ 里须有 KO）
 ## 致谢
 
 - HMA-OSS: frknkrc44（本仓库保留其模块文件）
-- 思路参考: Rouyashiki/Tosya（未使用其代码）
